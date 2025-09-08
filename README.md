@@ -1,70 +1,70 @@
-# Getting Started with Create React App
+## Accessibility Assistant
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+An AI-powered web app that helps developers and content creators improve web accessibility.
+The tool checks text or HTML snippets for accessibility issues, such as:
 
-## Available Scripts
+- Missing or unclear alt text for images
 
-In the project directory, you can run:
+- Complicated, hard-to-read sentences
 
-### `npm start`
+It then provides AI-generated suggestions to make content more inclusive and user-friendly.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Built with React, styled with TailwindCSS, and powered by the Google Gemini API.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Demo
 
-### `npm test`
+Paste some HTML or text and click Check Accessibility.
+Example input:
+<img src="dog.png"> This text is unnecessarily complicated.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Example output:
 
-### `npm run build`
+- Alt text suggestions:
+  - "A dog"
+  - "A happy golden retriever playing fetch"
+  - alt="" (for decorative images)
+- Improved sentence:
+  - "This is Buster, our family pet."
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Getting Started
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Prerequisites
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- Node.js (v18 or later recommended)
+- npm
 
-### `npm run eject`
+Installation
+Clone the repo and install dependencies:
+git clone https://github.com/your-username/accessibility-assistant.git
+cd accessibility-assistant
+npm install
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Environment Variables
+Create a .env file in the project root and add your Gemini API key:
+REACT_APP_GEMINI_API_KEY=your_api_key_here
+You can get a free key from Google AI Studio
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Run the app
+npm start
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Tech Stack
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+- React – UI framework
+- TailwindCSS – styling
+- Google Gemini API – AI text generation for accessibility suggestions
 
-## Learn More
+## Features
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- Detects missing or unclear alt text in images
+- Suggests multiple accessibility-friendly options
+- Simplifies complex text for better readability
+- Clean and responsive UI
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## Why This Project
 
-### Code Splitting
+Web accessibility is often overlooked, leaving many users excluded from digital content. This project demonstrates how AI can lower the barrier to adopting accessibility best practices, helping developers and creators build more inclusive websites.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 📸 Screenshot
 
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Here’s an example of the app in action:
+![Accessibility Assistant screenshot](demo-screenshot.png)
